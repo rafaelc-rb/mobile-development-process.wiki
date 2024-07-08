@@ -1,7 +1,7 @@
 Os espaços de atividades no desenvolvimento de *softwares mobile* são desenhados para focar nas atividades essenciais que garantem a qualidade e eficiência do processo. Cada área de interesse possui atividades específicas que são cruciais para o desenvolvimento de um aplicativo mobile de alta qualidade.
 
 <p>
-    <img src="https://github.com/rafaelc-rb/mobile-development-process/blob/main/mobile-essence/activity-spaces.png" alt="Espaços de atividade do Essence Mobile" width="60%">
+    <img src="https://github.com/rafaelc-rb/mobile-development-process/blob/main/mobile-essence/activity-spaces.png" alt="Espaços de atividade do Essence Mobile" width="70%">
 </p>
 
 *Fonte: Adaptação do SEMAT (2018)*
