@@ -1,5 +1,3 @@
-## Áreas de Interesse
-
 O Kernel é organizado em três áreas distintas de interesse, cada uma focando em um aspecto específico do projeto de *software mobile*.
 
 ![Áreas de interesse do Essence Mobile](assets/imgs/process-models/interests.png)
