@@ -4,6 +4,7 @@ Os espaços de atividades no desenvolvimento de *softwares mobile* são desenhad
     <img src="https://github.com/rafaelc-rb/mobile-development-process/blob/main/mobile-essence/activity-spaces.png" alt="Espaços de atividade do Essence Mobile" width="60%">
 </p>
 
+*Fonte: Adaptação do SEMAT (2018)*
 
 ### Usuário Mobile
 Os espaços de atividades na área de interesse **Usuário mobile** focam em entender as necessidades dos usuários mobile e garantir que o aplicativo atenda a essas necessidades específicas:
